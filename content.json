@@ -1,0 +1,19 @@
+{
+  "name": "Midtown Barbershop",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Midtown Barbershop. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13142245807",
+  "address": "2919 Olive Street, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#1d780c",
+    "accent": "#cdb838"
+  },
+  "recommended_domain": "midtownbarbershop.us",
+  "template": "bold"
+}
